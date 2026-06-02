@@ -1,0 +1,31 @@
+Отчет 
+
+1. Общее количество логов: 372
+
+2. Количество по уровням:
+   DEBUG: 116
+   INFO: 249
+   WARN: 1
+   ERROR: 6
+
+3. Промежуток логов:
+   Старт: 2026-04-11T23:35
+   Конец: 2026-04-16T10:51:28.025
+
+4. Группировка по дням:
+   2026-04-11: 20
+   2026-04-12: 40
+   2026-04-13: 85
+   2026-04-14: 86
+   2026-04-16: 141
+
+5. Самый 'ошибочный' день: 2026-04-14
+
+6. Топ сообщений:
+   Запрос к datacollector-service прошел успешно! — 109
+   Вызов datacollector-service, operationType = PENALTY_CALCULATION — 55
+   Вызов datacollector-service, operationType = COMISSION_CALCULATION — 55
+   Вызов report-service, operationType = PRESENTMENT — 6
+   Fill pool skipped, pool has sufficient level or currently being filled. — 4
+
+ конец
